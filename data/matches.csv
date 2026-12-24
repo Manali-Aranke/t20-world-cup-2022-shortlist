@@ -1,0 +1,40 @@
+match_id,date,stage,team1,team2,result,winner,decided_by,scores,city
+1298135,2022-10-16,Group A,Namibia,Sri Lanka,win,Namibia,,Namibia 163; Sri Lanka 108,Geelong
+1298136,2022-10-16,Group A,United Arab Emirates,Netherlands,win,Netherlands,,United Arab Emirates 111; Netherlands 112,Geelong
+1298137,2022-10-17,Group B,Scotland,West Indies,win,Scotland,,Scotland 160; West Indies 118,Hobart
+1298138,2022-10-17,Group B,Zimbabwe,Ireland,win,Zimbabwe,,Zimbabwe 174; Ireland 143,Hobart
+1298139,2022-10-18,Group A,Namibia,Netherlands,win,Netherlands,,Namibia 121; Netherlands 122,Geelong
+1298140,2022-10-18,Group A,Sri Lanka,United Arab Emirates,win,Sri Lanka,,Sri Lanka 152; United Arab Emirates 73,Geelong
+1298141,2022-10-19,Group B,Scotland,Ireland,win,Ireland,,Scotland 176; Ireland 180,Hobart
+1298142,2022-10-19,Group B,West Indies,Zimbabwe,win,West Indies,,West Indies 153; Zimbabwe 122,Hobart
+1298143,2022-10-20,Group A,Sri Lanka,Netherlands,win,Sri Lanka,,Sri Lanka 162; Netherlands 146,Geelong
+1298144,2022-10-20,Group A,United Arab Emirates,Namibia,win,United Arab Emirates,,United Arab Emirates 148; Namibia 141,Geelong
+1298145,2022-10-21,Group B,West Indies,Ireland,win,Ireland,,West Indies 146; Ireland 150,Hobart
+1298146,2022-10-21,Group B,Scotland,Zimbabwe,win,Zimbabwe,,Scotland 132; Zimbabwe 133,Hobart
+1298147,2022-10-22,Group 1,New Zealand,Australia,win,New Zealand,,New Zealand 200; Australia 111,Sydney
+1298149,2022-10-23,Group 1,Ireland,Sri Lanka,win,Sri Lanka,,Ireland 128; Sri Lanka 133,Hobart
+1298150,2022-10-23,Group 2,Pakistan,India,win,India,,Pakistan 159; India 160,Melbourne
+1298151,2022-10-24,Group 2,Bangladesh,Netherlands,win,Bangladesh,,Bangladesh 144; Netherlands 135,Hobart
+1298152,2022-10-24,Group 2,Zimbabwe,South Africa,no result,,,Zimbabwe 79; South Africa 51,Hobart
+1298153,2022-10-25,Group 1,Sri Lanka,Australia,win,Australia,,Sri Lanka 157; Australia 158,Perth
+1298154,2022-10-26,Group 1,Ireland,England,win,Ireland,D/L,Ireland 157; England 105,Melbourne
+1298156,2022-10-27,Group 2,South Africa,Bangladesh,win,South Africa,,South Africa 205; Bangladesh 101,Sydney
+1298157,2022-10-27,Group 2,India,Netherlands,win,India,,India 179; Netherlands 123,Sydney
+1298158,2022-10-27,Group 2,Zimbabwe,Pakistan,win,Zimbabwe,,Zimbabwe 130; Pakistan 129,Perth
+1298161,2022-10-29,Group 1,New Zealand,Sri Lanka,win,New Zealand,,New Zealand 167; Sri Lanka 102,Sydney
+1298162,2022-10-30,Group 2,Bangladesh,Zimbabwe,win,Bangladesh,,Bangladesh 150; Zimbabwe 147,Brisbane
+1298163,2022-10-30,Group 2,Netherlands,Pakistan,win,Pakistan,,Netherlands 91; Pakistan 95,Perth
+1298164,2022-10-30,Group 2,India,South Africa,win,South Africa,,India 133; South Africa 137,Perth
+1298165,2022-10-31,Group 1,Australia,Ireland,win,Australia,,Australia 179; Ireland 137,Brisbane
+1298167,2022-11-01,Group 1,England,New Zealand,win,England,,England 179; New Zealand 159,Brisbane
+1298168,2022-11-02,Group 2,Zimbabwe,Netherlands,win,Netherlands,,Zimbabwe 117; Netherlands 120,Adelaide
+1298169,2022-11-02,Group 2,India,Bangladesh,win,India,D/L,India 184; Bangladesh 145,Adelaide
+1298170,2022-11-03,Group 2,Pakistan,South Africa,win,Pakistan,D/L,Pakistan 185; South Africa 108,Sydney
+1298171,2022-11-04,Group 1,New Zealand,Ireland,win,New Zealand,,New Zealand 185; Ireland 150,Adelaide
+1298173,2022-11-05,Group 1,Sri Lanka,England,win,England,,Sri Lanka 141; England 144,Sydney
+1298174,2022-11-06,Group 2,Netherlands,South Africa,win,Netherlands,,Netherlands 158; South Africa 145,Adelaide
+1298175,2022-11-06,Group 2,Bangladesh,Pakistan,win,Pakistan,,Bangladesh 127; Pakistan 128,Adelaide
+1298176,2022-11-06,Group 2,India,Zimbabwe,win,India,,India 186; Zimbabwe 115,Melbourne
+1298177,2022-11-09,Semi Final,New Zealand,Pakistan,win,Pakistan,,New Zealand 152; Pakistan 153,Sydney
+1298178,2022-11-10,Semi Final,India,England,win,England,,India 168; England 170,Adelaide
+1298179,2022-11-13,Final,Pakistan,England,win,England,,Pakistan 137; England 138,Melbourne

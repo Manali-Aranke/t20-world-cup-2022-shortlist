@@ -1,0 +1,465 @@
+match_id,date,team,bowler,balls,runs,wickets,dot_balls
+1298135,2022-10-16,Sri Lanka,M Theekshana,24,23,1,7
+1298135,2022-10-16,Sri Lanka,PVD Chameera,24,39,1,6
+1298135,2022-10-16,Sri Lanka,PM Liyanagamage,24,37,2,6
+1298135,2022-10-16,Sri Lanka,C Karunaratne,24,36,1,7
+1298135,2022-10-16,Sri Lanka,PWH de Silva,24,27,1,8
+1298135,2022-10-16,Namibia,MG Erasmus,6,8,0,1
+1298135,2022-10-16,Namibia,D Wiese,24,16,2,13
+1298135,2022-10-16,Namibia,BM Scholtz,24,18,2,10
+1298135,2022-10-16,Namibia,B Shikongo,18,22,2,6
+1298135,2022-10-16,Namibia,JJ Smit,18,16,1,7
+1298135,2022-10-16,Namibia,JN Frylinck,24,26,2,10
+1298136,2022-10-16,Netherlands,FJ Klaassen,24,13,2,18
+1298136,2022-10-16,Netherlands,TJG Pringle,24,13,1,11
+1298136,2022-10-16,Netherlands,LV van Beek,12,19,0,5
+1298136,2022-10-16,Netherlands,BFW de Leede,18,19,3,9
+1298136,2022-10-16,Netherlands,PA van Meekeren,24,21,0,11
+1298136,2022-10-16,Netherlands,RE van der Merwe,18,19,1,7
+1298136,2022-10-16,United Arab Emirates,Junaid Siddique,24,24,3,10
+1298136,2022-10-16,United Arab Emirates,Basil Hameed,6,7,1,4
+1298136,2022-10-16,United Arab Emirates,Aayan Afzal Khan,18,15,1,8
+1298136,2022-10-16,United Arab Emirates,KP Meiyappan,24,22,1,11
+1298136,2022-10-16,United Arab Emirates,Zahoor Khan,24,11,1,14
+1298136,2022-10-16,United Arab Emirates,Zawar Farid,17,24,0,2
+1298136,2022-10-16,United Arab Emirates,Kashif Daud,6,5,0,1
+1298137,2022-10-17,West Indies,KR Mayers,12,24,0,5
+1298137,2022-10-17,West Indies,AJ Hosein,24,31,0,8
+1298137,2022-10-17,West Indies,AS Joseph,24,28,2,9
+1298137,2022-10-17,West Indies,OC McCoy,18,25,0,6
+1298137,2022-10-17,West Indies,JO Holder,18,14,2,8
+1298137,2022-10-17,West Indies,OF Smith,24,31,1,6
+1298137,2022-10-17,Scotland,MRJ Watt,24,12,3,16
+1298137,2022-10-17,Scotland,BTJ Wheal,24,32,2,10
+1298137,2022-10-17,Scotland,JH Davey,18,34,1,8
+1298137,2022-10-17,Scotland,SM Sharif,21,23,1,7
+1298137,2022-10-17,Scotland,MA Leask,24,15,2,11
+1298138,2022-10-17,Ireland,J Little,24,24,3,11
+1298138,2022-10-17,Ireland,MR Adair,24,39,2,6
+1298138,2022-10-17,Ireland,BJ McCarthy,24,24,0,11
+1298138,2022-10-17,Ireland,C Campher,18,29,0,6
+1298138,2022-10-17,Ireland,Simi Singh,18,31,2,5
+1298138,2022-10-17,Ireland,GJ Delany,12,21,0,4
+1298138,2022-10-17,Zimbabwe,R Ngarava,24,22,2,13
+1298138,2022-10-17,Zimbabwe,TL Chatara,24,22,2,13
+1298138,2022-10-17,Zimbabwe,B Muzarabani,24,23,3,14
+1298138,2022-10-17,Zimbabwe,LM Jongwe,12,24,0,1
+1298138,2022-10-17,Zimbabwe,SC Williams,18,20,1,3
+1298138,2022-10-17,Zimbabwe,Sikandar Raza,18,22,1,8
+1298139,2022-10-18,Netherlands,FJ Klaassen,18,15,0,11
+1298139,2022-10-18,Netherlands,TJG Pringle,18,15,1,8
+1298139,2022-10-18,Netherlands,BFW de Leede,18,18,2,6
+1298139,2022-10-18,Netherlands,CN Ackermann,18,17,1,8
+1298139,2022-10-18,Netherlands,PA van Meekeren,24,18,1,11
+1298139,2022-10-18,Netherlands,T van der Gugten,18,29,0,4
+1298139,2022-10-18,Netherlands,RE van der Merwe,6,6,1,1
+1298139,2022-10-18,Namibia,BM Scholtz,24,21,1,10
+1298139,2022-10-18,Namibia,D Wiese,15,22,0,4
+1298139,2022-10-18,Namibia,MG Erasmus,18,13,0,8
+1298139,2022-10-18,Namibia,B Shikongo,6,18,0,1
+1298139,2022-10-18,Namibia,JJ Smit,24,24,2,9
+1298139,2022-10-18,Namibia,JN Frylinck,24,16,1,11
+1298139,2022-10-18,Namibia,JN Loftie-Eaton,6,8,0,2
+1298140,2022-10-18,United Arab Emirates,Junaid Siddique,24,36,0,8
+1298140,2022-10-18,United Arab Emirates,Kashif Daud,6,14,0,0
+1298140,2022-10-18,United Arab Emirates,Zahoor Khan,24,26,2,10
+1298140,2022-10-18,United Arab Emirates,Aayan Afzal Khan,18,16,1,7
+1298140,2022-10-18,United Arab Emirates,Aryan Lakra,18,24,1,5
+1298140,2022-10-18,United Arab Emirates,KP Meiyappan,24,19,3,12
+1298140,2022-10-18,United Arab Emirates,Basil Hameed,6,13,0,1
+1298140,2022-10-18,Sri Lanka,PM Liyanagamage,18,14,1,12
+1298140,2022-10-18,Sri Lanka,M Theekshana,19,15,2,10
+1298140,2022-10-18,Sri Lanka,PVD Chameera,23,15,3,16
+1298140,2022-10-18,Sri Lanka,C Karunaratne,12,14,0,5
+1298140,2022-10-18,Sri Lanka,PWH de Silva,24,8,3,17
+1298140,2022-10-18,Sri Lanka,MD Shanaka,7,7,1,3
+1298141,2022-10-19,Ireland,J Little,24,30,1,10
+1298141,2022-10-19,Ireland,MR Adair,24,23,1,12
+1298141,2022-10-19,Ireland,BJ McCarthy,24,59,0,4
+1298141,2022-10-19,Ireland,GJ Delany,18,28,0,3
+1298141,2022-10-19,Ireland,Simi Singh,12,16,0,2
+1298141,2022-10-19,Ireland,C Campher,12,9,2,7
+1298141,2022-10-19,Ireland,GH Dockrell,6,9,0,1
+1298141,2022-10-19,Scotland,MRJ Watt,24,39,1,10
+1298141,2022-10-19,Scotland,BTJ Wheal,24,25,1,11
+1298141,2022-10-19,Scotland,JH Davey,24,46,0,5
+1298141,2022-10-19,Scotland,SM Sharif,18,32,1,3
+1298141,2022-10-19,Scotland,CN Greaves,12,18,0,1
+1298141,2022-10-19,Scotland,MA Leask,12,16,1,2
+1298142,2022-10-19,Zimbabwe,R Ngarava,18,20,0,9
+1298142,2022-10-19,Zimbabwe,TL Chatara,18,22,0,5
+1298142,2022-10-19,Zimbabwe,B Muzarabani,24,38,2,10
+1298142,2022-10-19,Zimbabwe,RP Burl,18,27,0,5
+1298142,2022-10-19,Zimbabwe,Sikandar Raza,24,19,3,7
+1298142,2022-10-19,Zimbabwe,SC Williams,18,17,1,7
+1298142,2022-10-19,West Indies,KR Mayers,6,17,0,3
+1298142,2022-10-19,West Indies,AJ Hosein,24,25,1,12
+1298142,2022-10-19,West Indies,AS Joseph,24,16,4,16
+1298142,2022-10-19,West Indies,OC McCoy,18,19,1,9
+1298142,2022-10-19,West Indies,JO Holder,20,12,3,12
+1298142,2022-10-19,West Indies,OF Smith,18,31,1,8
+1298143,2022-10-20,Netherlands,FJ Klaassen,24,34,1,9
+1298143,2022-10-20,Netherlands,TJG Pringle,18,22,0,8
+1298143,2022-10-20,Netherlands,RE van der Merwe,18,16,0,10
+1298143,2022-10-20,Netherlands,PA van Meekeren,24,25,2,11
+1298143,2022-10-20,Netherlands,BFW de Leede,18,31,2,5
+1298143,2022-10-20,Netherlands,T van der Gugten,18,31,1,3
+1298143,2022-10-20,Sri Lanka,DM de Silva,6,5,0,1
+1298143,2022-10-20,Sri Lanka,CBRLS Kumara,24,28,1,14
+1298143,2022-10-20,Sri Lanka,B Fernando,24,33,1,11
+1298143,2022-10-20,Sri Lanka,M Theekshana,24,32,2,12
+1298143,2022-10-20,Sri Lanka,PWH de Silva,24,28,3,11
+1298143,2022-10-20,Sri Lanka,C Karunaratne,12,11,0,6
+1298143,2022-10-20,Sri Lanka,MD Shanaka,6,7,0,3
+1298144,2022-10-20,Namibia,R Trumpelmann,24,22,0,10
+1298144,2022-10-20,Namibia,D Wiese,24,27,1,12
+1298144,2022-10-20,Namibia,BM Scholtz,24,22,1,11
+1298144,2022-10-20,Namibia,JJ Smit,24,39,0,11
+1298144,2022-10-20,Namibia,JN Frylinck,18,30,0,3
+1298144,2022-10-20,Namibia,B Shikongo,6,8,1,1
+1298144,2022-10-20,United Arab Emirates,Basil Hameed,18,17,2,10
+1298144,2022-10-20,United Arab Emirates,Junaid Siddique,24,35,1,8
+1298144,2022-10-20,United Arab Emirates,Zahoor Khan,24,20,2,15
+1298144,2022-10-20,United Arab Emirates,Ahmed Raza,6,9,0,1
+1298144,2022-10-20,United Arab Emirates,KP Meiyappan,24,34,1,8
+1298144,2022-10-20,United Arab Emirates,Aayan Afzal Khan,12,7,0,5
+1298144,2022-10-20,United Arab Emirates,Waseem Muhammad,12,16,1,3
+1298145,2022-10-21,Ireland,J Little,24,31,0,8
+1298145,2022-10-21,Ireland,MR Adair,24,26,0,12
+1298145,2022-10-21,Ireland,BJ McCarthy,24,33,1,9
+1298145,2022-10-21,Ireland,C Campher,12,28,0,2
+1298145,2022-10-21,Ireland,Simi Singh,12,11,1,4
+1298145,2022-10-21,Ireland,GJ Delany,24,16,3,12
+1298145,2022-10-21,West Indies,OC McCoy,21,27,0,11
+1298145,2022-10-21,West Indies,AJ Hosein,24,38,1,5
+1298145,2022-10-21,West Indies,AS Joseph,24,39,0,9
+1298145,2022-10-21,West Indies,OF Smith,12,23,0,4
+1298145,2022-10-21,West Indies,JO Holder,24,23,0,7
+1298146,2022-10-21,Zimbabwe,TL Chatara,24,14,2,14
+1298146,2022-10-21,Zimbabwe,R Ngarava,24,28,2,12
+1298146,2022-10-21,Zimbabwe,B Muzarabani,24,34,1,9
+1298146,2022-10-21,Zimbabwe,SC Williams,18,19,0,4
+1298146,2022-10-21,Zimbabwe,Sikandar Raza,24,20,1,10
+1298146,2022-10-21,Zimbabwe,W Madhevere,6,7,0,1
+1298146,2022-10-21,Scotland,BTJ Wheal,24,26,1,12
+1298146,2022-10-21,Scotland,JH Davey,18,16,2,8
+1298146,2022-10-21,Scotland,SM Sharif,15,23,0,4
+1298146,2022-10-21,Scotland,MRJ Watt,24,19,1,9
+1298146,2022-10-21,Scotland,MA Leask,24,36,1,4
+1298146,2022-10-21,Scotland,CS MacLeod,6,11,0,0
+1298147,2022-10-22,Australia,MA Starc,24,36,0,5
+1298147,2022-10-22,Australia,JR Hazlewood,24,41,2,8
+1298147,2022-10-22,Australia,PJ Cummins,24,46,0,8
+1298147,2022-10-22,Australia,MP Stoinis,24,38,0,3
+1298147,2022-10-22,Australia,A Zampa,24,39,1,4
+1298147,2022-10-22,New Zealand,TA Boult,24,24,2,13
+1298147,2022-10-22,New Zealand,TG Southee,13,6,3,10
+1298147,2022-10-22,New Zealand,MJ Santner,24,31,3,10
+1298147,2022-10-22,New Zealand,LH Ferguson,18,20,1,9
+1298147,2022-10-22,New Zealand,IS Sodhi,24,29,1,8
+1298149,2022-10-23,Sri Lanka,B Fernando,24,27,1,10
+1298149,2022-10-23,Sri Lanka,CBRLS Kumara,12,12,1,6
+1298149,2022-10-23,Sri Lanka,M Theekshana,24,19,2,8
+1298149,2022-10-23,Sri Lanka,C Karunaratne,24,29,1,7
+1298149,2022-10-23,Sri Lanka,PWH de Silva,24,25,2,6
+1298149,2022-10-23,Sri Lanka,DM de Silva,12,13,1,3
+1298149,2022-10-23,Ireland,J Little,24,45,0,5
+1298149,2022-10-23,Ireland,MR Adair,12,16,0,2
+1298149,2022-10-23,Ireland,BJ McCarthy,12,16,0,4
+1298149,2022-10-23,Ireland,GJ Delany,24,28,1,8
+1298149,2022-10-23,Ireland,C Campher,6,8,0,2
+1298149,2022-10-23,Ireland,Simi Singh,12,20,0,3
+1298150,2022-10-23,India,B Kumar,24,22,1,17
+1298150,2022-10-23,India,Arshdeep Singh,24,32,3,10
+1298150,2022-10-23,India,Mohammed Shami,24,25,1,14
+1298150,2022-10-23,India,HH Pandya,24,30,3,10
+1298150,2022-10-23,India,R Ashwin,18,23,0,5
+1298150,2022-10-23,India,AR Patel,6,21,0,2
+1298150,2022-10-23,Pakistan,Shaheen Shah Afridi,24,34,0,7
+1298150,2022-10-23,Pakistan,Naseem Shah,24,23,1,10
+1298150,2022-10-23,Pakistan,Haris Rauf,24,36,2,11
+1298150,2022-10-23,Pakistan,Shadab Khan,24,21,0,10
+1298150,2022-10-23,Pakistan,Mohammad Nawaz,24,42,2,8
+1298151,2022-10-24,Netherlands,FJ Klaassen,24,33,1,10
+1298151,2022-10-24,Netherlands,CN Ackermann,6,4,0,2
+1298151,2022-10-24,Netherlands,PA van Meekeren,24,21,2,10
+1298151,2022-10-24,Netherlands,BFW de Leede,18,29,2,9
+1298151,2022-10-24,Netherlands,TJG Pringle,12,10,1,4
+1298151,2022-10-24,Netherlands,Shariz Ahmad,18,27,1,5
+1298151,2022-10-24,Netherlands,LV van Beek,18,12,1,7
+1298151,2022-10-24,Bangladesh,Taskin Ahmed,24,25,4,16
+1298151,2022-10-24,Bangladesh,Hasan Mahmud,24,15,2,16
+1298151,2022-10-24,Bangladesh,Shakib Al Hasan,24,32,1,6
+1298151,2022-10-24,Bangladesh,Mustafizur Rahman,24,20,0,14
+1298151,2022-10-24,Bangladesh,Soumya Sarkar,18,29,1,5
+1298151,2022-10-24,Bangladesh,Mosaddek Hossain,6,14,0,0
+1298152,2022-10-24,South Africa,K Rabada,12,20,0,4
+1298152,2022-10-24,South Africa,WD Parnell,12,6,1,9
+1298152,2022-10-24,South Africa,L Ngidi,12,20,2,6
+1298152,2022-10-24,South Africa,KA Maharaj,6,10,0,1
+1298152,2022-10-24,South Africa,A Nortje,13,10,1,5
+1298152,2022-10-24,Zimbabwe,TL Chatara,6,23,0,0
+1298152,2022-10-24,Zimbabwe,R Ngarava,6,17,0,2
+1298152,2022-10-24,Zimbabwe,Sikandar Raza,6,11,0,1
+1298153,2022-10-25,Australia,JR Hazlewood,24,26,1,13
+1298153,2022-10-25,Australia,PJ Cummins,24,36,1,12
+1298153,2022-10-25,Australia,MA Starc,24,23,1,13
+1298153,2022-10-25,Australia,AC Agar,24,25,1,8
+1298153,2022-10-25,Australia,MP Stoinis,12,17,0,1
+1298153,2022-10-25,Australia,MR Marsh,6,14,0,1
+1298153,2022-10-25,Australia,GJ Maxwell,6,5,1,2
+1298153,2022-10-25,Sri Lanka,B Fernando,5,5,0,2
+1298153,2022-10-25,Sri Lanka,DM de Silva,13,18,1,4
+1298153,2022-10-25,Sri Lanka,CBRLS Kumara,21,22,0,15
+1298153,2022-10-25,Sri Lanka,C Karunaratne,18,20,1,6
+1298153,2022-10-25,Sri Lanka,M Theekshana,18,23,1,11
+1298153,2022-10-25,Sri Lanka,PWH de Silva,18,53,0,0
+1298153,2022-10-25,Sri Lanka,MD Shanaka,6,10,0,2
+1298154,2022-10-26,England,BA Stokes,14,8,1,7
+1298154,2022-10-26,England,CR Woakes,18,41,0,4
+1298154,2022-10-26,England,MA Wood,24,34,3,13
+1298154,2022-10-26,England,SM Curran,18,31,2,7
+1298154,2022-10-26,England,AU Rashid,24,24,0,6
+1298154,2022-10-26,England,LS Livingstone,18,17,3,5
+1298154,2022-10-26,Ireland,J Little,18,16,2,11
+1298154,2022-10-26,Ireland,MR Adair,12,10,0,5
+1298154,2022-10-26,Ireland,BJ McCarthy,18,20,1,7
+1298154,2022-10-26,Ireland,F Hand,12,17,1,6
+1298154,2022-10-26,Ireland,GJ Delany,21,33,0,5
+1298154,2022-10-26,Ireland,GH Dockrell,6,5,1,2
+1298156,2022-10-27,Bangladesh,Taskin Ahmed,18,46,1,7
+1298156,2022-10-27,Bangladesh,Mehedi Hasan Miraz,18,32,0,4
+1298156,2022-10-27,Bangladesh,Hasan Mahmud,24,36,1,11
+1298156,2022-10-27,Bangladesh,Mustafizur Rahman,24,25,0,7
+1298156,2022-10-27,Bangladesh,Mosaddek Hossain,12,16,0,5
+1298156,2022-10-27,Bangladesh,Shakib Al Hasan,18,33,2,7
+1298156,2022-10-27,Bangladesh,Afif Hossain,6,11,1,1
+1298156,2022-10-27,South Africa,K Rabada,18,24,1,8
+1298156,2022-10-27,South Africa,WD Parnell,12,18,0,3
+1298156,2022-10-27,South Africa,A Nortje,21,10,4,16
+1298156,2022-10-27,South Africa,KA Maharaj,24,24,1,6
+1298156,2022-10-27,South Africa,T Shamsi,24,20,3,12
+1298157,2022-10-27,Netherlands,FJ Klaassen,24,33,1,9
+1298157,2022-10-27,Netherlands,TJG Pringle,24,30,0,6
+1298157,2022-10-27,Netherlands,PA van Meekeren,24,32,1,9
+1298157,2022-10-27,Netherlands,BFW de Leede,18,33,0,6
+1298157,2022-10-27,Netherlands,LV van Beek,24,45,0,3
+1298157,2022-10-27,Netherlands,Shariz Ahmad,6,5,0,2
+1298157,2022-10-27,India,B Kumar,18,9,2,14
+1298157,2022-10-27,India,Arshdeep Singh,24,37,2,9
+1298157,2022-10-27,India,Mohammed Shami,24,27,1,10
+1298157,2022-10-27,India,AR Patel,24,18,2,11
+1298157,2022-10-27,India,HH Pandya,6,9,0,1
+1298157,2022-10-27,India,R Ashwin,24,21,2,13
+1298158,2022-10-27,Pakistan,Shaheen Shah Afridi,24,29,0,9
+1298158,2022-10-27,Pakistan,Naseem Shah,24,34,0,7
+1298158,2022-10-27,Pakistan,Mohammad Wasim,24,24,4,16
+1298158,2022-10-27,Pakistan,Haris Rauf,24,12,1,15
+1298158,2022-10-27,Pakistan,Shadab Khan,24,23,3,8
+1298158,2022-10-27,Zimbabwe,R Ngarava,24,24,0,15
+1298158,2022-10-27,Zimbabwe,B Muzarabani,24,18,1,11
+1298158,2022-10-27,Zimbabwe,B Evans,24,25,2,12
+1298158,2022-10-27,Zimbabwe,Sikandar Raza,24,25,3,13
+1298158,2022-10-27,Zimbabwe,LM Jongwe,6,10,1,2
+1298158,2022-10-27,Zimbabwe,SC Williams,12,15,0,1
+1298158,2022-10-27,Zimbabwe,RP Burl,6,7,0,0
+1298161,2022-10-29,Sri Lanka,M Theekshana,24,35,1,7
+1298161,2022-10-29,Sri Lanka,CAK Rajitha,24,23,2,16
+1298161,2022-10-29,Sri Lanka,DM de Silva,12,14,1,4
+1298161,2022-10-29,Sri Lanka,PWH de Silva,24,22,1,9
+1298161,2022-10-29,Sri Lanka,CBRLS Kumara,18,37,1,2
+1298161,2022-10-29,Sri Lanka,C Karunaratne,18,34,0,5
+1298161,2022-10-29,New Zealand,TG Southee,24,12,1,18
+1298161,2022-10-29,New Zealand,TA Boult,24,13,4,18
+1298161,2022-10-29,New Zealand,LH Ferguson,24,35,1,11
+1298161,2022-10-29,New Zealand,MJ Santner,24,21,2,13
+1298161,2022-10-29,New Zealand,IS Sodhi,20,21,2,11
+1298162,2022-10-30,Zimbabwe,R Ngarava,24,24,2,11
+1298162,2022-10-30,Zimbabwe,B Muzarabani,12,13,2,8
+1298162,2022-10-30,Zimbabwe,TL Chatara,18,18,0,7
+1298162,2022-10-30,Zimbabwe,Sikandar Raza,24,35,1,2
+1298162,2022-10-30,Zimbabwe,B Evans,18,32,0,2
+1298162,2022-10-30,Zimbabwe,W Madhevere,12,18,0,0
+1298162,2022-10-30,Zimbabwe,SC Williams,12,10,1,4
+1298162,2022-10-30,Bangladesh,Taskin Ahmed,24,19,3,15
+1298162,2022-10-30,Bangladesh,Hasan Mahmud,24,36,0,8
+1298162,2022-10-30,Bangladesh,Mosaddek Hossain,24,34,2,11
+1298162,2022-10-30,Bangladesh,Mustafizur Rahman,24,15,2,11
+1298162,2022-10-30,Bangladesh,Shakib Al Hasan,24,34,0,5
+1298163,2022-10-30,Pakistan,Shaheen Shah Afridi,24,19,1,13
+1298163,2022-10-30,Pakistan,Naseem Shah,24,11,1,15
+1298163,2022-10-30,Pakistan,Mohammad Wasim,18,15,2,10
+1298163,2022-10-30,Pakistan,Haris Rauf,18,10,1,11
+1298163,2022-10-30,Pakistan,Shadab Khan,24,22,3,11
+1298163,2022-10-30,Pakistan,Mohammad Nawaz,12,11,0,3
+1298163,2022-10-30,Netherlands,FJ Klaassen,18,26,0,4
+1298163,2022-10-30,Netherlands,PA van Meekeren,24,19,1,15
+1298163,2022-10-30,Netherlands,BD Glover,17,22,2,9
+1298163,2022-10-30,Netherlands,TJG Pringle,6,12,0,1
+1298163,2022-10-30,Netherlands,LV van Beek,12,9,0,5
+1298163,2022-10-30,Netherlands,RE van der Merwe,6,7,0,1
+1298164,2022-10-30,South Africa,WD Parnell,24,15,3,16
+1298164,2022-10-30,South Africa,K Rabada,24,26,0,13
+1298164,2022-10-30,South Africa,L Ngidi,24,29,4,10
+1298164,2022-10-30,South Africa,A Nortje,24,23,1,12
+1298164,2022-10-30,South Africa,KA Maharaj,18,28,0,5
+1298164,2022-10-30,South Africa,AK Markram,6,5,0,1
+1298164,2022-10-30,India,B Kumar,22,21,0,13
+1298164,2022-10-30,India,Arshdeep Singh,24,25,2,13
+1298164,2022-10-30,India,Mohammed Shami,24,13,1,15
+1298164,2022-10-30,India,HH Pandya,24,29,1,8
+1298164,2022-10-30,India,R Ashwin,24,43,1,5
+1298165,2022-10-31,Ireland,J Little,24,21,2,13
+1298165,2022-10-31,Ireland,MR Adair,24,59,0,6
+1298165,2022-10-31,Ireland,BJ McCarthy,24,29,3,7
+1298165,2022-10-31,Ireland,GJ Delany,18,29,0,10
+1298165,2022-10-31,Ireland,F Hand,6,15,0,2
+1298165,2022-10-31,Ireland,GH Dockrell,24,24,0,8
+1298165,2022-10-31,Australia,JR Hazlewood,18,24,0,8
+1298165,2022-10-31,Australia,PJ Cummins,24,28,2,14
+1298165,2022-10-31,Australia,GJ Maxwell,13,14,2,6
+1298165,2022-10-31,Australia,MA Starc,24,43,2,11
+1298165,2022-10-31,Australia,A Zampa,24,19,2,9
+1298165,2022-10-31,Australia,MP Stoinis,6,6,1,2
+1298167,2022-11-01,New Zealand,TA Boult,24,40,0,8
+1298167,2022-11-01,New Zealand,TG Southee,24,43,1,9
+1298167,2022-11-01,New Zealand,MJ Santner,24,25,1,8
+1298167,2022-11-01,New Zealand,LH Ferguson,24,45,2,6
+1298167,2022-11-01,New Zealand,IS Sodhi,24,23,1,10
+1298167,2022-11-01,England,MM Ali,6,4,0,3
+1298167,2022-11-01,England,CR Woakes,24,33,2,9
+1298167,2022-11-01,England,AU Rashid,24,33,0,6
+1298167,2022-11-01,England,SM Curran,24,26,2,9
+1298167,2022-11-01,England,MA Wood,18,25,1,8
+1298167,2022-11-01,England,LS Livingstone,18,26,0,4
+1298167,2022-11-01,England,BA Stokes,6,10,1,2
+1298168,2022-11-02,Netherlands,FJ Klaassen,24,17,1,17
+1298168,2022-11-02,Netherlands,PA van Meekeren,24,29,3,13
+1298168,2022-11-02,Netherlands,BD Glover,24,29,2,15
+1298168,2022-11-02,Netherlands,LV van Beek,14,17,2,8
+1298168,2022-11-02,Netherlands,BFW de Leede,24,14,2,11
+1298168,2022-11-02,Netherlands,RE van der Merwe,6,8,0,2
+1298168,2022-11-02,Zimbabwe,TL Chatara,24,22,0,14
+1298168,2022-11-02,Zimbabwe,R Ngarava,24,18,2,15
+1298168,2022-11-02,Zimbabwe,B Muzarabani,24,23,2,14
+1298168,2022-11-02,Zimbabwe,SC Williams,18,21,0,8
+1298168,2022-11-02,Zimbabwe,Sikandar Raza,6,6,0,0
+1298168,2022-11-02,Zimbabwe,LM Jongwe,12,25,1,3
+1298169,2022-11-02,Bangladesh,Taskin Ahmed,24,15,0,16
+1298169,2022-11-02,Bangladesh,Shoriful Islam,24,57,0,7
+1298169,2022-11-02,Bangladesh,Hasan Mahmud,24,47,3,7
+1298169,2022-11-02,Bangladesh,Mustafizur Rahman,24,31,0,9
+1298169,2022-11-02,Bangladesh,Shakib Al Hasan,24,33,2,3
+1298169,2022-11-02,India,B Kumar,18,27,0,7
+1298169,2022-11-02,India,Arshdeep Singh,24,38,2,10
+1298169,2022-11-02,India,Mohammed Shami,18,25,1,7
+1298169,2022-11-02,India,AR Patel,6,6,0,2
+1298169,2022-11-02,India,R Ashwin,12,19,0,4
+1298169,2022-11-02,India,HH Pandya,18,28,2,8
+1298170,2022-11-03,South Africa,WD Parnell,24,31,1,10
+1298170,2022-11-03,South Africa,K Rabada,24,44,1,7
+1298170,2022-11-03,South Africa,L Ngidi,24,32,1,11
+1298170,2022-11-03,South Africa,A Nortje,24,41,4,11
+1298170,2022-11-03,South Africa,T Shamsi,24,36,1,8
+1298170,2022-11-03,Pakistan,Shaheen Shah Afridi,18,14,3,11
+1298170,2022-11-03,Pakistan,Naseem Shah,18,19,1,10
+1298170,2022-11-03,Pakistan,Haris Rauf,18,44,1,2
+1298170,2022-11-03,Pakistan,Mohammad Wasim,12,13,1,3
+1298170,2022-11-03,Pakistan,Shadab Khan,12,16,2,5
+1298170,2022-11-03,Pakistan,Mohammad Nawaz,6,2,0,4
+1298171,2022-11-04,Ireland,J Little,24,22,3,10
+1298171,2022-11-04,Ireland,MR Adair,24,39,1,9
+1298171,2022-11-04,Ireland,BJ McCarthy,24,46,0,4
+1298171,2022-11-04,Ireland,GJ Delany,24,30,2,11
+1298171,2022-11-04,Ireland,F Hand,12,22,0,2
+1298171,2022-11-04,Ireland,GH Dockrell,12,18,0,4
+1298171,2022-11-04,New Zealand,TA Boult,24,38,0,8
+1298171,2022-11-04,New Zealand,TG Southee,24,29,2,8
+1298171,2022-11-04,New Zealand,LH Ferguson,24,22,3,10
+1298171,2022-11-04,New Zealand,MJ Santner,24,26,2,12
+1298171,2022-11-04,New Zealand,IS Sodhi,24,31,2,10
+1298173,2022-11-05,England,BA Stokes,18,24,1,8
+1298173,2022-11-05,England,CR Woakes,18,24,1,5
+1298173,2022-11-05,England,MA Wood,18,26,3,8
+1298173,2022-11-05,England,SM Curran,24,27,1,10
+1298173,2022-11-05,England,AU Rashid,24,16,1,11
+1298173,2022-11-05,England,LS Livingstone,12,16,0,2
+1298173,2022-11-05,England,MM Ali,6,5,0,1
+1298173,2022-11-05,Sri Lanka,M Theekshana,24,22,0,11
+1298173,2022-11-05,Sri Lanka,CAK Rajitha,18,40,0,4
+1298173,2022-11-05,Sri Lanka,CBRLS Kumara,22,24,2,11
+1298173,2022-11-05,Sri Lanka,PWH de Silva,24,23,2,11
+1298173,2022-11-05,Sri Lanka,DM de Silva,24,24,2,7
+1298173,2022-11-05,Sri Lanka,KIC Asalanka,6,8,0,1
+1298174,2022-11-06,South Africa,WD Parnell,24,32,0,10
+1298174,2022-11-06,South Africa,K Rabada,18,37,0,6
+1298174,2022-11-06,South Africa,L Ngidi,18,35,0,3
+1298174,2022-11-06,South Africa,A Nortje,24,10,1,14
+1298174,2022-11-06,South Africa,KA Maharaj,24,27,2,12
+1298174,2022-11-06,South Africa,AK Markram,12,16,1,3
+1298174,2022-11-06,Netherlands,FJ Klaassen,24,20,2,15
+1298174,2022-11-06,Netherlands,PA van Meekeren,18,33,1,5
+1298174,2022-11-06,Netherlands,CN Ackermann,18,16,0,6
+1298174,2022-11-06,Netherlands,RE van der Merwe,12,19,0,2
+1298174,2022-11-06,Netherlands,BD Glover,12,9,3,5
+1298174,2022-11-06,Netherlands,LV van Beek,18,23,0,4
+1298174,2022-11-06,Netherlands,BFW de Leede,18,25,2,4
+1298175,2022-11-06,Pakistan,Shaheen Shah Afridi,24,22,4,13
+1298175,2022-11-06,Pakistan,Naseem Shah,18,15,0,9
+1298175,2022-11-06,Pakistan,Mohammad Wasim,12,19,0,5
+1298175,2022-11-06,Pakistan,Haris Rauf,24,21,1,11
+1298175,2022-11-06,Pakistan,Shadab Khan,24,30,2,8
+1298175,2022-11-06,Pakistan,Iftikhar Ahmed,18,15,1,9
+1298175,2022-11-06,Bangladesh,Taskin Ahmed,18,26,0,10
+1298175,2022-11-06,Bangladesh,Nasum Ahmed,24,14,1,13
+1298175,2022-11-06,Bangladesh,Shakib Al Hasan,24,35,1,6
+1298175,2022-11-06,Bangladesh,Mustafizur Rahman,24,21,1,8
+1298175,2022-11-06,Bangladesh,Ebadat Hossain,19,25,1,7
+1298176,2022-11-06,Zimbabwe,R Ngarava,24,44,1,12
+1298176,2022-11-06,Zimbabwe,TL Chatara,24,34,0,5
+1298176,2022-11-06,Zimbabwe,B Muzarabani,24,50,1,5
+1298176,2022-11-06,Zimbabwe,WP Masakadza,12,12,0,5
+1298176,2022-11-06,Zimbabwe,RP Burl,6,14,0,1
+1298176,2022-11-06,Zimbabwe,Sikandar Raza,18,18,1,5
+1298176,2022-11-06,Zimbabwe,SC Williams,12,9,2,6
+1298176,2022-11-06,India,B Kumar,18,11,1,14
+1298176,2022-11-06,India,Arshdeep Singh,12,9,1,9
+1298176,2022-11-06,India,Mohammed Shami,12,14,2,7
+1298176,2022-11-06,India,HH Pandya,18,16,2,10
+1298176,2022-11-06,India,R Ashwin,24,22,3,13
+1298176,2022-11-06,India,AR Patel,20,40,1,4
+1298177,2022-11-09,Pakistan,Shaheen Shah Afridi,24,24,2,11
+1298177,2022-11-09,Pakistan,Naseem Shah,24,30,0,8
+1298177,2022-11-09,Pakistan,Haris Rauf,24,32,0,6
+1298177,2022-11-09,Pakistan,Mohammad Wasim,12,15,0,3
+1298177,2022-11-09,Pakistan,Shadab Khan,24,33,0,7
+1298177,2022-11-09,Pakistan,Mohammad Nawaz,12,12,1,2
+1298177,2022-11-09,New Zealand,TA Boult,24,33,2,9
+1298177,2022-11-09,New Zealand,TG Southee,19,24,0,7
+1298177,2022-11-09,New Zealand,LH Ferguson,24,37,0,7
+1298177,2022-11-09,New Zealand,MJ Santner,24,26,1,6
+1298177,2022-11-09,New Zealand,IS Sodhi,24,26,0,4
+1298178,2022-11-10,England,BA Stokes,12,18,0,5
+1298178,2022-11-10,England,CR Woakes,18,24,1,5
+1298178,2022-11-10,England,SM Curran,24,42,0,9
+1298178,2022-11-10,England,AU Rashid,24,20,1,8
+1298178,2022-11-10,England,LS Livingstone,18,21,0,7
+1298178,2022-11-10,England,CJ Jordan,24,43,3,8
+1298178,2022-11-10,India,B Kumar,12,25,0,4
+1298178,2022-11-10,India,Arshdeep Singh,12,15,0,4
+1298178,2022-11-10,India,AR Patel,24,30,0,10
+1298178,2022-11-10,India,Mohammed Shami,18,39,0,7
+1298178,2022-11-10,India,R Ashwin,12,27,0,1
+1298178,2022-11-10,India,HH Pandya,18,34,0,5
+1298179,2022-11-13,England,BA Stokes,24,32,1,6
+1298179,2022-11-13,England,CR Woakes,18,26,0,7
+1298179,2022-11-13,England,SM Curran,24,12,3,15
+1298179,2022-11-13,England,AU Rashid,24,22,2,10
+1298179,2022-11-13,England,CJ Jordan,24,27,2,9
+1298179,2022-11-13,England,LS Livingstone,6,16,0,1
+1298179,2022-11-13,Pakistan,Shaheen Shah Afridi,13,13,1,6
+1298179,2022-11-13,Pakistan,Naseem Shah,24,30,0,15
+1298179,2022-11-13,Pakistan,Haris Rauf,24,23,2,13
+1298179,2022-11-13,Pakistan,Shadab Khan,24,20,1,10
+1298179,2022-11-13,Pakistan,Mohammad Wasim,24,38,1,5
+1298179,2022-11-13,Pakistan,Iftikhar Ahmed,5,13,0,0
